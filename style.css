@@ -1,0 +1,51 @@
+/* Reset some basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Map container */
+#map {
+  height: 80vh;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Custom popup image */
+.popup-image {
+  width: 100%;
+  height: auto;
+  max-height: 180px;
+  object-fit: cover;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+
+/* Optional: custom popup styling */
+.leaflet-popup-content-wrapper.custom-popup {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  padding: 10px;
+}
+
+.leaflet-popup-tip {
+  background: #fff;
+}
